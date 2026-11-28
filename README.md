@@ -1,33 +1,57 @@
 # Insurance Charges Prediction
 
-A Machine Learning project that predicts estimated medical insurance charges based on user information.
+An end-to-end Machine Learning project that predicts estimated medical insurance charges based on user information.
+
+## Live Demo
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://insurance-prediction-2512.streamlit.app)
+
+**Live Application:** https://insurance-prediction-2512.streamlit.app
 
 ## Project Overview
 
-This project uses Machine Learning regression models to estimate yearly medical insurance charges.
+This project uses Machine Learning regression algorithms to estimate medical insurance charges based on personal and lifestyle-related information.
 
-The application provides a simple and interactive interface built using Streamlit.
+The application provides an interactive interface built with Streamlit, allowing users to enter their details and receive estimated insurance charges.
 
 ## Machine Learning Models
+
+Two regression algorithms were implemented and evaluated:
 
 - Linear Regression
 - Random Forest Regressor
 
-Random Forest Regressor is used for the final prediction.
+| Model | R² Score |
+|---|---:|
+| Linear Regression | 0.80 |
+| Random Forest Regressor | 0.87 |
+
+**Final Model:** Random Forest Regressor
 
 ## Features
 
+The application accepts the following inputs:
+
 - Age
 - Gender
-- BMI
+- BMI (Body Mass Index)
 - Number of Children
 - Smoking Status
 - Region
+
+## Prediction Output
+
+The application displays:
+
+- Estimated Yearly Insurance Charges (USD)
+- Estimated Yearly Insurance Charges (INR)
+- Estimated Monthly Insurance Charges (INR)
 
 ## Technologies Used
 
 - Python
 - Pandas
+- NumPy
 - Scikit-learn
 - Joblib
 - Streamlit
@@ -45,31 +69,47 @@ Insurance_Prediction/
 ├── .gitignore
 │
 └── notebooks/
-    └── insurance_model_training.ipynb
+    └── Insurance_Model_Prediction.ipynb
 ```
 
-## Run Locally
+## Installation and Setup
 
-1. Clone this repository.
-2. Install the required libraries:
+### 1. Clone the Repository
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+git clone https://github.com/Rohit251205/Insurance-Prediction.git
+```
 
-3. Run the Streamlit application:
+### 2. Navigate to the Project Folder
 
-   ```bash
-   streamlit run app.py
-   ```
+```bash
+cd Insurance-Prediction
+```
 
-## Prediction Output
+### 3. Install Dependencies
 
-The application displays:
+```bash
+pip install -r requirements.txt
+```
 
-- Estimated yearly insurance charges in USD
-- Estimated yearly insurance charges in INR
-- Estimated monthly insurance charges in INR
+### 4. Run the Streamlit Application
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your default web browser.
+
+## Model Files
+
+The trained Machine Learning model and scaler are stored as serialized `.pkl` files and loaded by the Streamlit application for predictions.
+
+- `insurance_model.pkl`
+- `scaler.pkl`
+
+## Deployment
+
+The application is deployed using **Streamlit Community Cloud** and connected to the GitHub repository.
 
 ## Disclaimer
 
@@ -77,4 +117,10 @@ This is an estimated prediction, not a final insurance quote.
 
 ## Author
 
-Rohit Prajapati
+**Rohit Prajapati**
+
+GitHub: https://github.com/Rohit251205
+
+---
+
+If you find this project useful, feel free to explore the repository.
